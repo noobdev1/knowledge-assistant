@@ -1,0 +1,17 @@
+[project]
+name = "knowledge-assistant"
+version = "0.1.0"
+description = "Enterprise Knowledge Assistant: RAG over PDFs with Gemini, citations and an API-calling agent"
+requires-python = ">=3.10"
+dependencies = [
+  "fastapi>=0.115",
+  "uvicorn[standard]>=0.30",
+  "python-multipart>=0.0.9",
+  "pypdf>=5.0",
+  "chromadb>=0.5",
+  "google-genai>=1.0",
+  "httpx>=0.27",
+  "pydantic-settings>=2.4",
+  "fpdf2>=2.8",
+  "pytest>=8.0",
+]
